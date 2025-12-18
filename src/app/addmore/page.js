@@ -280,6 +280,7 @@ const Addmore=()=>{
                                             <option value="DAR">DAR</option>
                                             <option value="SMCA">SMCA</option>
                                             <option value="IPR">IPR</option>
+                                            <option value="MRD">MRD</option>
                                          </select>
                                       </div>
                                    </div>
